@@ -1,0 +1,104 @@
+╔══════════════════════════════════════════════════════════════════════════════╗
+║                    FASHION STORE - ADMIN PANEL GUIDE                         ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STEP 1: LOGIN AS ADMIN                                                       │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   URL: http://localhost:8080/fashion_store_as2/login
+   
+   Login ID: admin
+   Password: admin123
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STEP 2: DASHBOARD (After Login)                                              │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   You will see 5 menu cards:
+   
+   ┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐
+   │   🛍️ Shop   │  │  🛒 Cart    │  │ 📁 Categories│  │ 📦 Products │  │ 📊 Reports  │
+   │             │  │             │  │             │  │             │  │             │
+   │   Browse    │  │  View Cart  │  │   Manage    │  │   Manage    │  │    View     │
+   │  Products   │  │             │  │ Categories  │  │  Products   │  │   Reports   │
+   └─────────────┘  └─────────────┘  └─────────────┘  └─────────────┘  └─────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ STEP 3: ADMIN NAVIGATION BAR (On Every Admin Page)                           │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   ╔════════════════════════════════════════════════════════════════════════╗
+   ║  🛍️ Fashion Store - Admin Panel                                        ║
+   ╠════════════════════════════════════════════════════════════════════════╣
+   ║  🏠 Dashboard | 📁 Categories | 📦 Products | 📊 Reports | 🛍️ Shop | 🚪 Logout  ║
+   ╚════════════════════════════════════════════════════════════════════════╝
+
+   Click any link to navigate instantly!
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ ADMIN FEATURES                                                                │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   📁 CATEGORIES PAGE
+   ├── Add new category
+   ├── Set parent category (for subcategories)
+   ├── View all categories
+   └── Delete categories
+
+   📦 PRODUCTS PAGE
+   ├── Add new product
+   ├── Edit existing product
+   ├── Delete product
+   ├── Set price, discount, stock
+   └── Assign to category
+
+   📊 REPORTS PAGE
+   ├── Stock Report (all products with stock levels)
+   └── Frequent Visitors (users with >5 visits)
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ QUICK START: ADD YOUR FIRST PRODUCT                                          │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   1. Login as admin
+   2. Click "📁 Categories" 
+   3. Add category: "Clothing"
+   4. Click "📦 Products"
+   5. Fill form:
+      - Product Name: T-Shirt
+      - Price: 999
+      - Unit: piece
+      - Discount: 10
+      - Category: Clothing
+      - Stock: 50
+   6. Click "Add Product"
+   7. Click "🛍️ Shop" to see your product!
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ NAVIGATION TIPS                                                               │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   ✓ Use the top navigation bar to switch between admin pages
+   ✓ Click "🏠 Dashboard" to return to main menu
+   ✓ Click "🛍️ Shop" to see customer view
+   ✓ Click "🚪 Logout" when done
+
+┌──────────────────────────────────────────────────────────────────────────────┐
+│ CUSTOMER VIEW (Regular Users)                                                 │
+└──────────────────────────────────────────────────────────────────────────────┘
+
+   Regular users (non-admin) only see:
+   
+   ┌─────────────┐  ┌─────────────┐
+   │   🛍️ Shop   │  │  🛒 Cart    │
+   │             │  │             │
+   │   Browse    │  │  View Cart  │
+   │  Products   │  │             │
+   └─────────────┘  └─────────────┘
+
+   They CANNOT access Categories, Products, or Reports pages.
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  Need help? Check SETUP_GUIDE.md or QUICK_FIX.md                             ║
+╚══════════════════════════════════════════════════════════════════════════════╝

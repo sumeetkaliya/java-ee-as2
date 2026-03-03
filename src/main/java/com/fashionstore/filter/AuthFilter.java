@@ -10,7 +10,7 @@ import jakarta.servlet.http.*;
 
 import java.io.IOException;
 
-@WebFilter(urlPatterns = {"/dashboard", "/shop", "/cart", "/admin/*"})
+@WebFilter(urlPatterns = {"/dashboard", "/shop", "/cart", "/checkout", "/admin/*"})
 public class AuthFilter implements Filter {
 
     @Override
