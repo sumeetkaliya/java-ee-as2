@@ -79,5 +79,40 @@ public class UserDAO {
             return false;
         }
     }
+    
+    
+    public User authenticateUser(String loginId, String password) {
+
+    String sql = "SELECT * FROM user_master WHERE login_id = ? AND password = ?";
+
+    try (Connection con = dataSource.getConnection();
+         PreparedStatement ps = con.prepareStatement(sql)) {
+
+        ps.setString(1, loginId);
+        ps.setString(2, password);
+
+        ResultSet rs = ps.executeQuery();
+
+        if (rs.next()) {
+
+            User user = new User();
+            user.setUserId(rs.getInt("user_id"));
+            user.setUsername(rs.getString("username"));
+            user.setLoginId(rs.getString("login_id"));
+            user.setEmail(rs.getString("email"));
+            user.setRole(rs.getString("role"));
+
+            return user;
+        }
+
+    } catch (SQLException e) {
+        e.printStackTrace();
+    }
+
+    return null;
+}
+    
+    
+    
 
 }
